@@ -4,4 +4,6 @@
     <string name="title_activity_main">Melomania</string>
     <string name="package_name">be.melomania.app</string>
     <string name="custom_url_scheme">be.melomania.app</string>
+    <string name="default_notification_channel_id">melomania_general</string>
+    <string name="default_notification_channel_name">General notifications</string>
 </resources>
